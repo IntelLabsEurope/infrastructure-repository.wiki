@@ -5,7 +5,6 @@ List of Kind:
 === List of Kind ===
 (Top-Down list from pop to physical resources)
 
-{| class="wikitable"
 |-
 ! Kind !! Endpoint !! Description !! Properties !! Action
 |-
@@ -640,8 +639,8 @@ List of Kind:
 |-
 | Switch Interface link || /pop/<pop_id>/switch-interface/link/ || Link between Switch Interface and Network card of Physical Node ||
 * occi.epa.label (immutable)
-|| GET
-|}
+|| GET |
+
 
 = API Usage Details =
 
